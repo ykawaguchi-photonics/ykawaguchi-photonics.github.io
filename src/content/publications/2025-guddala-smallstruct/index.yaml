@@ -26,7 +26,8 @@ tags:
   - "WS2"
   - "topological metamaterials"
 featured: false
-selfRole: "co"
+selfRole: "first"
+equalFirst: 3
 
 image: ./cover.jpg
 imageAlt: "Journal cover art showing excitons on a patterned triangular-lattice metamaterial with two differently colored topological domains."

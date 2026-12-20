@@ -28,6 +28,7 @@ tags:
   - "Aharonov-Bohm effect"
 featured: true
 selfRole: "first"
+equalFirst: 3
 featuredRank: 1
 
 image: ./figure.png

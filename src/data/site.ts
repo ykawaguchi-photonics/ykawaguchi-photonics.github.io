@@ -1,6 +1,7 @@
 // Single source of truth for identity, affiliation, and profile links.
-// Samsung rule: affiliation is stated as "Researcher at Samsung R&D", and the work there is
-// described by the single word "metasurfaces" only — never tools, projects, products or results.
+// Samsung rule: the position is stated as "Staff Engineer in Photonics and Optics at Samsung R&D
+// Japan", and the work there only as "flat optics and metasurfaces for optical devices" — never
+// tools, projects, products or results.
 export const site = {
   name: "Yuma Kawaguchi",
   title: "Photonics Design Engineer",
@@ -10,8 +11,8 @@ export const site = {
     "Photonics Design Engineer — silicon photonics and metasurface design, adjoint inverse design, and FEM- and FDTD-verified components through to GDS layout.",
   description:
     "Yuma Kawaguchi is a photonics design engineer working on silicon photonics, metasurfaces, and topological photonics. Publications, research notes, and simulation projects.",
-  position: "Researcher",
-  affiliation: "Samsung R&D",
+  position: "Staff Engineer in Photonics and Optics",
+  affiliation: "Samsung R&D Japan",
   location: "Yokohama, Japan",
   languages: "Japanese (native) · English (fluent, full working proficiency)",
   // Public 2-page industry resume. Leave empty to hide the download button/link; set to

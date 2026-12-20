@@ -4,8 +4,11 @@ import { SELF_NAME } from "../utils/content";
 export interface Props {
   authors: string[];
   max?: number;
+  /** number of leading authors who contributed equally (marked with *) */
+  equal?: number;
 }
-const { authors, max } = Astro.props;
+const { authors, max, equal = 0 } = Astro.props;
+const isEqual = (a: string) => authors.indexOf(a) < equal;
 
 // When truncating, always keep the self-author visible.
 let shown = authors;
@@ -23,14 +26,26 @@ if (max && authors.length > max) {
     shown.map((a, i) => (
       <>
         {SELF_NAME.test(a) ? <strong class="self">{a}</strong> : a}
+        {isEqual(a) && <sup class="eq" title="Equal contribution">*</sup>}
         {i < shown.length - 1 ? ", " : ""}
       </>
     ))
   }
   {truncated && <span class="muted">, et al.</span>}
+  {equal > 0 && <span class="eq-note">(*Equal contribution)</span>}
 </span>
 
 <style>
+  .eq {
+    color: var(--accent);
+    margin-left: 0.05em;
+  }
+  .eq-note {
+    margin-left: 0.5em;
+    font-size: 0.85em;
+    color: var(--text-faint);
+    white-space: nowrap;
+  }
   .self {
     color: var(--text);
     font-weight: 650;

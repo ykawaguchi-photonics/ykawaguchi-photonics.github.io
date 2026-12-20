@@ -6,12 +6,14 @@ Live URL: https://ykawaguchi-photonics.github.io (`site` in `astro.config.mjs`).
 
 ## Hard rules (never break these)
 
-1. **Samsung.** The only permitted mentions are the affiliation "Researcher at
-   Samsung R&D" (from `src/data/site.ts`) and the single word "metasurfaces"
-   to describe the work there (e.g. "…, where I work on metasurfaces",
-   "Metasurfaces."). Never name tools, projects, products, customers, results
-   or unpublished work there, and never infer or speculate about them. No
-   Samsung images or data. The same applies to the resume in `resume/`.
+1. **Samsung.** The only permitted mentions are the position "Staff Engineer in
+   Photonics and Optics at Samsung R&D Japan" (from `src/data/site.ts`; set by
+   Yuma 2026-12-19) and the description "flat optics and metasurfaces for
+   optical devices" for the work there (e.g. "…, where I work on flat optics
+   and metasurfaces for optical devices"). Never name tools, projects,
+   products, customers, results or unpublished work there, and never infer or
+   speculate about them. No Samsung images or data. The same applies to the
+   resume in `resume/`.
 2. **No patents.** No Patents page, nav item, list, or mention anywhere.
 3. **The CV is private reference material.** Yuma's full CV contains
    confidential information. Never copy, commit, upload, or link it. Read it
@@ -257,7 +259,7 @@ rendered (`isConfirmed()` in `src/utils/content.ts`). Home-page order:
 ```bash
 npm run build && npx astro check
 grep -ril "patent" dist/ ; echo "(expect nothing)"
-grep -rl "Samsung" dist/ | head   # only the affiliation (+ "metasurfaces") should match
+grep -rl "Samsung" dist/ | head   # only the approved position + description (hard rule 1) should match
 grep -rn "\[CHECK\]\|\[INSERT" dist/ | head   # expect nothing (placeholders never published)
 git ls-files | grep -iE "\.(pdf|docx)$|cv" ; echo "(expect no CV files)"
 ```

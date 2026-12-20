@@ -27,7 +27,8 @@ tags:
   - "valley polarization"
   - "nonreciprocity"
 featured: true
-selfRole: "co"
+selfRole: "first"
+equalFirst: 2
 featuredRank: 3
 
 # Optional figure: put an image in this folder and uncomment.

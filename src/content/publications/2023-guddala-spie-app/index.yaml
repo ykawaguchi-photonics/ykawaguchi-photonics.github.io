@@ -21,7 +21,8 @@ tags:
   - "TMD"
   - "WS2"
 featured: false
-selfRole: "co"
+selfRole: "first"
+equalFirst: 3
 
 # Optional figure: put an image in this folder and uncomment.
 # image: ./figure.png

@@ -35,6 +35,9 @@ const publications = defineCollection({
       // Order on the Home page "Selected publications" (1 = first). Unranked featured papers follow by date.
       featuredRank: z.number().int().positive().optional(),
       selfRole: z.enum(["first", "corresponding", "co"]).optional(),
+      // Number of leading authors who contributed equally (co-first authors), e.g. 3 = the
+      // first three. They get an asterisk and an "*Equal contribution" note.
+      equalFirst: z.number().int().min(2).optional(),
       // "My role" / "Key result" lines shown above the abstract. Text containing "[" (e.g. a
       // [CHECK] placeholder) is treated as unconfirmed and never rendered (see isConfirmed()).
       role: z.string().optional(),

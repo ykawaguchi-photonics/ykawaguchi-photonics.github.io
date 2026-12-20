@@ -42,7 +42,7 @@ const searchText = [d.title, d.authors.join(" "), d.venue, d.venueShort ?? "", d
   }
   <div class="body">
     <H class="title"><a href={href}>{d.title}</a></H>
-    <p class="meta"><Authors authors={d.authors} max={compact ? 6 : undefined} /></p>
+    <p class="meta"><Authors authors={d.authors} max={compact ? 6 : undefined} equal={d.equalFirst} /></p>
     <p class="venue">
       <em>{compact ? (d.venueShort ?? d.venue) : venueLine(pub)}</em>
       <span class="sep" aria-hidden="true">·</span>

@@ -19,7 +19,6 @@ const year = new Date().getFullYear();
   </div>
   <div class="container legal">
     <p>© {year} {site.name}. Built with Astro.</p>
-    <p class="sig" aria-hidden="true"><span class="p">+</span> <span class="n">−</span> Re{"{"}H<sub>z</sub> e<sup>−iωt</sup>{"}"}</p>
   </div>
 </footer>
 
@@ -67,13 +66,5 @@ const year = new Date().getFullYear();
     font-size: var(--step--1);
     color: var(--text-faint);
   }
-  .sig {
-    font-family: var(--font-mono);
-  }
-  .sig .p {
-    color: var(--accent);
-  }
-  .sig .n {
-    color: var(--ai);
-  }
+
 </style>

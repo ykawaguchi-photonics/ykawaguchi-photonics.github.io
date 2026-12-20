@@ -65,7 +65,7 @@ const bib = bibtex(pub);
   </Fragment>
 
   <div slot="header-extra" class="head-meta">
-    <p class="authors"><Authors authors={d.authors} /></p>
+    <p class="authors"><Authors authors={d.authors} equal={d.equalFirst} /></p>
     <p class="venue"><em>{venueLine(pub)}</em> ({d.year})</p>
     <ul class="link-list">
       {d.doi && <li><a class="chip" href={doiUrl(d.doi)} rel="noopener">DOI: {d.doi}</a></li>}

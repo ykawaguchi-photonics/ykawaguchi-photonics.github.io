@@ -39,13 +39,7 @@ const sine = Array.from({ length: periods }, (_, k) => {
     <p class="tagline">{site.tagline}</p>
     <figure class="hero-fig">
       <FieldVideo clip="topological" priority />
-      <figcaption>
-        <span class="legend"
-          ><i class="sw p"></i>Re{"{"}H<sub>z</sub>{"}"} &gt; 0 <span class="jp">朱</span>
-          <i class="sw n"></i>&lt; 0 <span class="jp">藍</span></span
-        >
-        <span>{clips.topological.en}</span>
-      </figcaption>
+      <figcaption>{clips.topological.en}</figcaption>
     </figure>
   </section>
 
@@ -70,7 +64,7 @@ const sine = Array.from({ length: periods }, (_, k) => {
       <div class="about">
         <div class="bio">
           <p>
-            I am a {site.position} at {site.affiliation} in {site.location}, where I work on metasurfaces. I received my
+            I am a {site.position} at {site.affiliation} in {site.location}, where I work on flat optics and metasurfaces for optical devices. I received my
             Ph.D. in Electrical Engineering from The City College of New York (CUNY) in 2024, with a dissertation on ring
             resonators with dichroic materials and spin-valley controlled topological photonic systems.
           </p>
@@ -184,11 +178,13 @@ const sine = Array.from({ length: periods }, (_, k) => {
                 <div>
                   <a href={`/publications/${p.id}/`}>{p.data.title}</a>
                   <span class="venue">{p.data.venueShort ?? p.data.venue}</span>
+                  {p.data.equalFirst && <span class="cofirst">· co-first author*</span>}
                 </div>
               </li>
             ))
           }
         </ol>
+        {featured.some((p) => p.data.equalFirst) && <p class="eq-foot">*Equal contribution (co-first authors).</p>}
         <a class="more" href="/publications/">All {pubs.length} publications →</a>
       </div>
     </section>
@@ -224,9 +220,6 @@ const sine = Array.from({ length: periods }, (_, k) => {
   }
   .n {
     color: var(--ai);
-  }
-  .jp {
-    font-family: var(--font-display);
   }
 
   /* ---------- hero ---------- */
@@ -265,25 +258,6 @@ const sine = Array.from({ length: periods }, (_, k) => {
     font-size: 0.8125rem;
     line-height: 1.55;
     color: var(--text-faint);
-  }
-  .legend {
-    font-family: var(--font-mono);
-    font-size: 0.75rem;
-    color: var(--text-muted);
-    white-space: nowrap;
-  }
-  .sw {
-    display: inline-block;
-    width: 0.65rem;
-    height: 0.65rem;
-    margin: 0 0.35rem -0.05rem 0.8rem;
-  }
-  .sw.p {
-    background: #d9482b;
-    margin-left: 0;
-  }
-  .sw.n {
-    background: var(--ai-deep);
   }
 
   /* the one phase line */
@@ -546,6 +520,16 @@ const sine = Array.from({ length: periods }, (_, k) => {
     font-style: italic;
     color: var(--text-muted);
     font-size: 0.875rem;
+  }
+  .eq-foot {
+    margin: var(--space-3) 0 0;
+    color: var(--text-faint);
+    font-size: 0.8125rem;
+  }
+  .cofirst {
+    margin-left: 0.4em;
+    color: var(--text-faint);
+    font-size: 0.8125rem;
   }
   .posts li {
     display: grid;

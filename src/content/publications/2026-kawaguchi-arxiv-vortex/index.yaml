@@ -26,6 +26,7 @@ tags:
   - "domain walls"
 featured: true
 selfRole: "first"
+equalFirst: 3
 featuredRank: 4
 
 # Optional figure: put an image in this folder and uncomment.

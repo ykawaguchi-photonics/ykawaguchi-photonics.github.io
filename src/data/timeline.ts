@@ -12,11 +12,11 @@ export type TimelineEntry = {
 export const positions: TimelineEntry[] = [
   {
     period: "Nov 2024 – Present",
-    role: "Researcher",
-    org: "Samsung R&D",
+    role: "Staff Engineer in Photonics and Optics",
+    org: "Samsung R&D Japan",
     place: "Yokohama, Japan",
-    // Samsung rule (CLAUDE.md): describe the work by the single word "metasurfaces" only.
-    detail: "Metasurfaces.",
+    // Samsung rule (CLAUDE.md): describe the work only with this approved sentence.
+    detail: "Flat optics and metasurfaces for optical devices.",
   },
   {
     period: "Sep 2024 – Oct 2024",
@@ -78,5 +78,11 @@ export const honors: TimelineEntry[] = [
     period: "2023", role: "Quad Fellowship", org: "Quad Fellowship",
   detail:
       "International STEM fellowship for emerging researchers from Australia, India, Japan, and the United States.",
+  },
+  {
+    period: "Feb – Mar 2026",
+    role: "Japanese Participating Youth, 37th Ship for World Youth Leaders Program",
+    org: "Cabinet Office, Government of Japan",
+    detail: "International youth exchange and leadership program organized by the Cabinet Office of Japan.",
   },
 ];

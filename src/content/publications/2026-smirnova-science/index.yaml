@@ -29,7 +29,8 @@ tags:
   - "topological metasurface"
   - "resonator"
 featured: true
-selfRole: "co"
+selfRole: "first"
+equalFirst: 3
 featuredRank: 5
 
 image: ./figure.png

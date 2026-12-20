@@ -1,0 +1,40 @@
+title: "Geometric-phase resonators"
+authors:
+  - "Daria Smirnova"
+  - "Yuma Kawaguchi"
+  - "Filipp Komissarenko"
+  - "Daria Kafeeva"
+  - "Dmitry Yasnov"
+  - "Svetlana Kiriushechkina"
+  - "Anton Vakulenko"
+  - "Andrea Alù"
+  - "Jeffery Allen"
+  - "Monica Allen"
+  - "Alexander B. Khanikaev"
+year: 2026
+date: "2026-12-10"
+venue: "Science"
+venueShort: "Science"
+volume: "394"
+issue: "6829"
+pages: "1254–1258"
+type: "journal"
+doi: "10.1126/science.aej9101"
+abstract: "Geometric phases govern wave and quantum dynamics in systems ranging from optical waveguides and metasurfaces to topological materials. Unlike conventional propagation phases, they arise from the path traced by a multimodal state during adiabatic evolution and can reshape interference and resonance. We introduce a geometric-phase resonator, whose resonance is set solely by a geometric phase. Implemented in a photonic topological metasurface, the resonator guides modes through an evolution that accumulates a 2π geometric phase, producing resonance without a dynamical propagation phase. As a result, the resonant frequency is independent of the resonator’s shape and length. Experiments on resonators with distinct geometries reveal a stable geometric resonance pinned to the frequency dictated by the geometric phase alone. This mechanism offers a route to spectrally robust photonic and wave-based devices."
+areas:
+  - "topological-photonics"
+  - "metasurfaces"
+tags:
+  - "geometric phase"
+  - "topological metasurface"
+  - "resonator"
+featured: true
+selfRole: "co"
+featuredRank: 5
+
+image: ./figure.png
+imageAlt: "Rendering of a hexagonal resonator in a photonic topological metasurface: light along the hexagonal path glows blue on one side and red on the other, with a blue and a red arrow and circular-polarization symbols at two corners."
+figures:
+  - src: ./figure.png
+    alt: "Rendering of a hexagonal resonator in a photonic topological metasurface: light along the hexagonal path glows blue on one side and red on the other, with a blue and a red arrow and circular-polarization symbols at two corners."
+    caption: "Geometric-phase resonator in a photonic topological metasurface: its resonance is set by a 2π geometric phase, not by the resonator's shape or length. From Smirnova et al., Science 394, 1254–1258 (2026)."
